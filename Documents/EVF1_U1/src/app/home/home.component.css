@@ -1,0 +1,20 @@
+/* src/app/home/home.component.css */
+
+.titulo-cft {
+  color: blue;
+}
+
+/* Opcional: Centrar el contenido para mejor presentación */
+.home-container {
+  text-align: center;
+  padding: 30px;
+}
+
+img {
+  max-width: 250px;
+  height: auto;
+  margin-top: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
